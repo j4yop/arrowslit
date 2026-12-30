@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "arrowslit.vercel.app" }],
+      "destination": "https://arrowslit.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.arrowslit.app" }],
+      "destination": "https://arrowslit.app/:path*",
+      "permanent": true
+    }
+  ]
+}
